@@ -1,0 +1,25 @@
+# 忽略 Unity 自動生成的暫存與快取資料夾
+/Library/
+/Temp/
+/Obj/
+/Logs/
+/UserSettings/
+/Build/
+/Builds/
+/DerivedData/
+
+# 忽略 IDE 與編譯產生的專案設定檔
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# 忽略系統產生的隱藏檔
+.DS_Store
+Thumbs.db
